@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5cd832d1-98c8-47db-86a0-e5be423e5a54">
+  <producedTypes>
+    <refType typeId="d71e3030-018a-4c48-9ddf-171db8c4fee0" valueTypeId="dcdb0877-71da-48f6-8c5c-6ebacb11f1b7"/>
+    <listType typeId="b6237813-9da5-4ead-8556-eaab4b27b843" valueTypeId="47939429-38f6-44f1-bac3-c25c0d0f12cb"/>
+    <managerType typeId="55d28920-5b5b-4247-9bb0-0787c87a508b" valueTypeId="8980295a-d83d-4e61-9bbb-eb2f5804b13c"/>
+  </producedTypes>
+  <name>Net_СтатусыЗаказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Net статусы заказа</value>
+  </synonym>
+  <comment>NET(ДОБАВЛЕНИЕ), Самжилин Д.Р., 25.12.2025, ЗАДАЧА: 12.4.2</comment>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b20e9f23-c71e-4734-9602-c360c8103a92">
+    <name>ВРаботе</name>
+    <synonym>
+      <key>ru</key>
+      <value>В работе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2ba46739-7e06-460d-bcf1-5e70f2861422">
+    <name>ОбратитьВнимание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обратить внимание</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4e75e4a5-01bf-44da-a95f-5fa593bc3f29">
+    <name>Выполнен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнен</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

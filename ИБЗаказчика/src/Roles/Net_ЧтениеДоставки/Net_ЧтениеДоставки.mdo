@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f2af7a30-d7dc-4d53-9f43-4933b43c64b1">
+  <name>Net_ЧтениеДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение доставки</value>
+  </synonym>
+  <comment>++ NET(ДОБАВЛЕНИЕ) Самжилин Д.Р., 30.11.2025, ЗАДАЧА: 12.1.3</comment>
+</mdclass:Role>

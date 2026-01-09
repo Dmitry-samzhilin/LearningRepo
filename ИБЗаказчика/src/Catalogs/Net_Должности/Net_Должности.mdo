@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d92009f6-a3cf-465d-bc73-bb956868191e">
+  <producedTypes>
+    <objectType typeId="2bf263b3-3ebf-4758-8a33-55024372e35d" valueTypeId="768f1064-3ab3-4c14-a401-49c1593f6872"/>
+    <refType typeId="5a2cccbb-299e-45c7-801d-9056330bb5e3" valueTypeId="a58dbaab-7c8c-498e-93dd-0bbb643ae36f"/>
+    <selectionType typeId="2990dfad-dba7-42b5-8244-c9a126d2513b" valueTypeId="3b666bd5-2315-47fb-b2ad-e9841a7c6b04"/>
+    <listType typeId="87eff369-e40e-4b19-9794-bee31cf7a1ff" valueTypeId="fde15d1a-943e-49c4-807d-5ae458ba68e6"/>
+    <managerType typeId="e7724901-fa11-4520-844b-432f3d01ab23" valueTypeId="e4330ca9-25a1-4454-9a6f-2baab30dc989"/>
+  </producedTypes>
+  <name>Net_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <comment>NET(ДОБАВЛЕНИЕ), Самжилин Д.Р., 15.11.2025, ЗАДАЧА: 11.2.1</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Net_Должности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Net_Должности.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

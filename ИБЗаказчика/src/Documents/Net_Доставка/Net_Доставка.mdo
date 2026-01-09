@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c6b5f80-612d-4f85-819e-f6224bc5ac3a">
+  <producedTypes>
+    <objectType typeId="67b13b36-a3bf-49da-8f14-0ee5353dddf3" valueTypeId="08990bfd-60de-48ab-935e-b225822effc6"/>
+    <refType typeId="85ba168e-3735-4b88-8dc8-0e609975cc19" valueTypeId="0751293e-f5ac-4611-8258-3b695e7aaeb9"/>
+    <selectionType typeId="c2e33064-ae8f-46bb-a285-5c2f1f5c6402" valueTypeId="8928d1e9-aceb-4ee9-bf74-422985430136"/>
+    <listType typeId="922c581f-699c-4ebb-8590-e3ef56c1fdac" valueTypeId="b2394b44-bfd4-4311-b9b8-de3c8e3d39c3"/>
+    <managerType typeId="a818eea6-9956-4bc0-95f8-4b788502ad76" valueTypeId="88cc4fd6-a9a0-4576-ba5d-9d495b4f9ee4"/>
+  </producedTypes>
+  <name>Net_Доставка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доставка</value>
+  </synonym>
+  <comment>++ NET (ДОБАВЛЕНИЕ) Самжилин Д.Р. 30.11.2025, ЗАДАЧА: 12-1-1</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Net_Доставка.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <basedOn>Document.РеализацияТоваровУслуг</basedOn>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Доставка</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.Net_Доставка.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.Net_Доставка.Form.ФормаСписка</defaultListForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="0b975c4e-e59b-423e-be4e-319a1771d3fb">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6fcc07e7-57a9-4078-8596-ed657d6418ad">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="27f2aaab-3fce-44fd-b9d4-5535ae16cbc2">
+    <name>Договор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Договор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДоговорыКонтрагентов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ed0b049f-420b-4ed6-9b44-b1fc7a51e59a">
+    <name>АдресДоставки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес доставки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fa224cf5-4616-4c40-a85d-2c53d7410d5e">
+    <name>Основание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.РеализацияТоваровУслуг</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="29db0360-772f-4af1-be44-c493267b25d1">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="096ea489-d13a-4c63-bfc9-9a5183bf2424">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="3e59cf9b-6afc-4d65-94f5-f1c94b7b324a">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="916e5351-7c63-477e-9fc2-d64cd6643b63">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="e7a790b5-92ef-43c7-a8bf-528e56732653">
+    <producedTypes>
+      <objectType typeId="d8be6a54-fbe5-481b-a92a-2c0838f53c4c" valueTypeId="6e6ed056-5591-47dd-9b83-1a1d48d13af3"/>
+      <rowType typeId="460cb941-871e-41bf-8ffd-4fbf671f10d1" valueTypeId="2e6ea666-1193-4864-9800-8ff1ccf32d6a"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="85bf117d-df24-4604-9195-250c8fadf582">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="bcbcb212-c20e-4434-97b3-c9af4ecb01fd">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <templates uuid="ca947983-fd9f-4038-a826-1c5478152ce0">
+    <name>ПФ_MXL_АнкетаДоставка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Анкета</value>
+    </synonym>
+    <comment>++ NET(ДОБАВЛЕНИЕ), Самжилин Д.Р., 18.12.2025, ЗАДАЧА:  12-3-1</comment>
+  </templates>
+  <templates uuid="ad983a70-87de-447a-80ba-e1c29dc3f466">
+    <name>ПФ_MXL_ТоварнаяНакладнаяДоставка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товарная накладная</value>
+    </synonym>
+    <comment>++ NET(ДОБАВЛЕНИЕ), Самжилин Д.Р., 18.12.2025, ЗАДАЧА:  12-3-1</comment>
+  </templates>
+  <templates uuid="e4548eaa-ea43-40e4-a99c-750308c80345">
+    <name>ПФ_DOC_Договор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Договор (docx)</value>
+    </synonym>
+    <comment>++ NET(ДОБАВЛЕНИЕ), Самжилин Д.Р., 18.12.2025, ЗАДАЧА:  12-3-1</comment>
+    <templateType>BinaryData</templateType>
+  </templates>
+</mdclass:Document>
